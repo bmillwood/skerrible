@@ -32,7 +32,7 @@
     version = "1.0.0";
   };
   "elm/virtual-dom" = {
-    sha256 = "0q1v5gi4g336bzz1lgwpn5b1639lrn63d8y6k6pimcyismp2i1yg";
-    version = "1.0.2";
+    sha256 = "17lw4iz7wli3ad4kkm32qm0bl1m1kqzwa4xivmb4sxi1ynwnla5r";
+    version = "1.0.6";
   };
 }
